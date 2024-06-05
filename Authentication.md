@@ -16,7 +16,13 @@ Example Responses:
 Status Code: 200
 {
 	"status": "success",
-	"message": "Login successful."
+	"message": "Login successful.",
+	"body": {
+		"id": "4312",
+		"name": "John Doe",
+		"email": "user@example.com",
+		"token": "R4nd0mlY.g3nEr4TeD.t0KeN"
+	}
 }
 ```
 ```json
@@ -55,7 +61,12 @@ Example Responses:
 Status Code: 200
 {
 	"status": "success",
-	"message": "Register successful."
+	"message": "Register successful.",
+	"body": {
+		"id": "4312",
+		"email": "user@example.com",
+		"token": "R4nd0mlY.g3nEr4TeD.t0KeN"
+	}
 }
 ```
 ```json
@@ -73,7 +84,7 @@ Status code: 500
 }
 ```
 ### 3. Logout
-- Endpoint: `/register`
+- Endpoint: `/logout`
 - HTTP Method: `POST`
 - Authentication: Required
 
@@ -90,6 +101,10 @@ Status Code: 200
 {
 	"status": "success",
 	"message": "Logout successful.",
+	"body": {
+		"id": "4312",
+		"token": ""
+	}
 }
 ```
 ```json
