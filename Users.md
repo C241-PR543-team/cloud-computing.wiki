@@ -1,4 +1,3 @@
-## Users
 This wiki page stores user-related APIs.
 ### 1. User Details
 - Endpoint: `/user/:user_id`
