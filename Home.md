@@ -1,132 +1,41 @@
 # Welcome to the cloud-computing wiki!
 This is a wiki page of [Moove](https://github.com/C241-PR543-team)'s back-end RESTful API.
 # Table of Contents
-- [API Documentation](#api-documentation)
+- [Home](https://github.com/C241-PR543-team/cloud-computing/wiki)
 	- [Authentication](#authentication)
 	- [Base URL](#base-url)
 	- [Endpoints](#endpoints)
-		- [1. Login](#login)
-		- [2. Register](#register)
-		- [3. Logout](#logout)
+- [Authentication](https://github.com/C241-PR543-team/cloud-computing/wiki/Authentication)
+- [Plan](https://github.com/C241-PR543-team/cloud-computing/wiki/Plan)
+- [Location & Place](https://github.com/C241-PR543-team/cloud-computing/wiki/Location)
+- [User](https://github.com/C241-PR543-team/cloud-computing/wiki/User)
 # API Documentation
 The following is Moove API documentation. Below you'll find all the necessary information to integrate and use our API effectively.
-## Authentication
-To access the Moove API, you need to obtain an API key. Please ask the CC members for the API key.
-
-Include your API key in the header of each API request, unless mentioned:
-```
-TBD
-```
 ## Base URL
 
 ```
 https://moove-c241-pr543.et.r.appspot.com/
 ```
 ## Endpoints
-### 1. Login
-- Endpoint: `/login`
-- HTTP Method: `POST`
-- Authentication: Not required
+This is a quick recap of Moove API endpoints, you can access the details on the related wiki pages.
 
-Example Request:
-```json
-{
-	"email": "user@example.com",
-	"password": "userpassword"
-}
-```
-Example Responses:
-```json
-Status Code: 200
-{
-	"status": "success",
-	"message": "Login successful."
-}
-```
-```json
-Status Code: 400
-{
-	"status": "fail",
-	"message": "Invalid email or password."
-}
-```
-```json
-Status code: 500
-{
-	"status": "error",
-	"message": "internal server error"
-}
-```
-### 2. Register
-- Endpoint: `/register`
-- HTTP Method: `POST`
-- Authentication: Not required
-> Please use country code at the start of the phone number.
-> i.e. `62895341517385` instead of `0895341517385`
-
-Example Request:
-```json
-{
-	"name": "John Doe",
-	"phone": "6281234567890",
-	"birthday": "2000-01-30",
-	"email": "user@example.com",
-	"password": "userpassword"
-}
-```
-Example Responses:
-```json
-Status Code: 200
-{
-	"status": "success",
-	"message": "Register successful."
-}
-```
-```json
-Status Code: 400
-{
-	"status": "fail",
-	"message": "Register failed."
-}
-```
-```json
-Status code: 500
-{
-	"status": "error",
-	"message": "internal server error."
-}
-```
-### 3. Logout
-- Endpoint: `/register`
-- HTTP Method: `POST`
-- Authentication: Required
-
-Example Request:
-```json
-{
-	"user_id": "4321",
-	"session_token": "r4nd0mstr1ng"
-}
-```
-Example Responses:
-```json
-Status Code: 200
-{
-	"status": "success",
-	"message": "Logout successful."
-}
-```
-```json
-Status Code: 400
-{
-	"status": "fail",
-	"message": "Logout failed."
-}
-```
-```json
-Status code: 500
-{
-	"status": "error",
-	"message": "internal server error"
-}
-```
+| Endpoint                 | HTTP Method | Description              | Auth | Available |
+| ------------------------ | ----------- | ------------------------ | ---- | --------- |
+| /login                   | POST        | Log in an user           | NO   | YES       |
+| /register                | POST        | Register a new user      | NO   | YES       |
+| /logout                  | POST        | Log out an user          | YES  | YES       |
+| /plans/top               | GET         | Get top plans            | YES  | NO        |
+| /plans/:plan_id          | GET         | Get plan details         | YES  | NO        |
+| /plans/:plan_id/reviews  | GET         | Get plan reviews         | YES  | NO        |
+| /plans/                  | POST        | Create a new plan        | YES  | NO        |
+| /plans/:plan_id          | PUT         | Edit a plan              | YES  | NO        |
+| /plans/:plan_id<br>      | DELETE      | Delete a plan            | YES  | NO        |
+| /location/:location_id   | GET         | Get a location/city      | YES  | NO        |
+| /places/:place_id        | GET         | Get a place/destination  | YES  | NO        |
+| /users/user_id           | GET         | Get user details         | YES  | NO        |
+| /users/user_id/history   | GET         | Get user trip history    | YES  | NO        |
+| /users/user_id/plan      | GET         | Get user saved plans     | YES  | NO        |
+| /users/user_id/interest  | GET         | Get user interests       | YES  | NO        |
+| /users/:user_id          | PUT         | Edit user info           | YES  | NO        |
+| /users/:user_id/password | PUT         | Reset user password      | YES  | NO        |
+| /users/password          | PUT         | Forget password recovery | NO   | NO        |
