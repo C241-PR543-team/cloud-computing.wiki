@@ -1,6 +1,6 @@
 This wiki page stores user-related APIs.
 ### 1. User Details
-- Endpoint: `/user/:user_id`
+- Endpoint: `/users/:user_id`
 - HTTP Method: `GET`
 - Authentication: Required
 
@@ -33,28 +33,28 @@ Status code: 500
 }
 ```
 ### 2. User Trips History
-- Endpoint: `/user/:user_id/history`
+- Endpoint: `/users/:user_id/history`
 - HTTP Method: `GET`
 - Authentication: Required
 ```
 TBD
 ```
 ### 3. User Saved Plans
-- Endpoint: `/user/:user_id/plan`
+- Endpoint: `/userss/:user_id/plan`
 - HTTP Method: `GET`
 - Authentication: Required
 ```
 TBD
 ```
 ### 4. User Interests
-- Endpoint: `/user/:user_id/interest`
+- Endpoint: `/users/:user_id/interest`
 - HTTP Method: `GET`
 - Authentication: Required
 ```
 TBD
 ```
 ### 5. Updating User Details
-- Endpoint: `/user/:user_id`
+- Endpoint: `/users/:user_id`
 - HTTP Method: `PUT`
 - Authentication: Required
 
@@ -98,7 +98,7 @@ Status code: 500
 }
 ```
 ### 6. Reset User Password
-- Endpoint: `/user/:user_id/password`
+- Endpoint: `/users/:user_id/password`
 - HTTP Method: `PUT`
 - Authentication: Required
 Example Request:
@@ -142,7 +142,7 @@ Status code: 500
 }
 ```
 ### 7. Forget Password
-- Endpoint: `/user/password`
+- Endpoint: `/users/password`
 - HTTP Method: `PUT`
 - Authentication: Not required
 ```
