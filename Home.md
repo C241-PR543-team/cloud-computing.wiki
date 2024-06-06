@@ -39,5 +39,5 @@ For every endpoint that require authorization, please provide the JWT token on h
 | /users/user_id/plan      | GET         | Get user saved plans     | YES  | NO        |
 | /users/user_id/interest  | GET         | Get user interests       | YES  | NO        |
 | /users/:user_id          | PUT         | Edit user info           | YES  | NO        |
-| /users/:user_id/password | PUT         | Reset user password      | YES  | NO        |
+| /users/:user_id/password | PUT         | Reset user password      | YES  | YES       |
 | /users/password          | PUT         | Forget password recovery | NO   | NO        |
