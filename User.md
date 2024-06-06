@@ -60,14 +60,14 @@ TBD
 ```
 TBD
 ```
-### 6. Reset Known User Password
+### 6. Reset User Password
 - Endpoint: `/user/:user_id/password`
 - HTTP Method: `PUT`
 - Authentication: Required
 ```
 TBD
 ```
-### 7. Reset Unknown User Password
+### 7. Forget Password
 - Endpoint: `/user/password`
 - HTTP Method: `POSt`
 - Authentication: Not required
