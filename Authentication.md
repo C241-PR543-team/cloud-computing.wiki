@@ -43,8 +43,10 @@ Status code: 500
 - Endpoint: `/register`
 - HTTP Method: `POST`
 - Authentication: Not required
-> Please use country code at the start of the phone number.
-> i.e. `62895341517385` instead of `0895341517385`
+
+Please use country code at the start of the phone number, e.g. `62895341517385` instead of `0895341517385`.
+
+`email` and `phone` is unique, no more than one user can use the same credentials.
 
 Example Request:
 ```json
