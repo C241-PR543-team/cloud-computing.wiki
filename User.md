@@ -12,7 +12,7 @@ Status Code: 200
 	"message": "Login successful.",
 	"data": {
 		"email": "user@example.com",
-		"phone": "userpassword",
+		"phone": "6281234567890",
 		"name": "John Doe",
 		"birthday": "1999-06-30"
 	}	
@@ -53,23 +53,97 @@ TBD
 ```
 TBD
 ```
-### 5. Updating User Info
+### 5. Updating User Details
 - Endpoint: `/user/:user_id`
 - HTTP Method: `PUT`
 - Authentication: Required
+
+Please use country code at the start of the phone number, e.g. `62895341517385` instead of `0895341517385`.
+
+`email` and `phone` is unique, no more than one user can use the same credentials.
+
+Example Request:
+```json
+{
+	"email": "newuser@example.com",
+	"phone": "62809887654321",
+	"name": "John Dane",
+	"birthday": "2000-07-29"
+}	
 ```
-TBD
+Example Responses:
+```json
+Status Code: 200
+{
+	"status": "success",
+	"message": "Update user successful.",
+	"data": {
+		"user_id": 4312,
+		"email": "newuser@example.com"
+	}	
+}
+```
+```json
+Status Code: 400
+{
+	"status": "fail",
+	"message": "Update user failed."
+}
+```
+```json
+Status code: 500
+{
+	"status": "error",
+	"message": "Internal server error."
+}
 ```
 ### 6. Reset User Password
 - Endpoint: `/user/:user_id/password`
 - HTTP Method: `PUT`
 - Authentication: Required
+Example Request:
+```json
+{
+	"passwordOld": "userpassword",
+	"passwordNew": "newuserpassword",
+}	
 ```
-TBD
+Example Responses:
+```json
+Status Code: 200
+{
+	"status": "success",
+	"message": "Reset password successful.",
+	"data": {
+		"user_id": 4312,
+		"email": "user@example.com"
+	}	
+}
+```
+```json
+Status Code: 400
+{
+	"status": "fail",
+	"message": "Invalid user_id or password."
+}
+```
+```json
+Status Code: 400
+{
+	"status": "fail",
+	"message": "New password and old password matched."
+}
+```
+```json
+Status code: 500
+{
+	"status": "error",
+	"message": "Internal server error."
+}
 ```
 ### 7. Forget Password
 - Endpoint: `/user/password`
-- HTTP Method: `POSt`
+- HTTP Method: `PUT`
 - Authentication: Not required
 ```
 TBD
