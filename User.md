@@ -9,7 +9,7 @@ Example Responses:
 Status Code: 200
 {
 	"status": "success",
-	"message": "Login successful.",
+	"message": "Getting user successful.",
 	"data": {
 		"email": "user@example.com",
 		"phone": "6281234567890",
