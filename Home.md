@@ -14,7 +14,7 @@ The following is Moove API documentation. Below you'll find all the necessary in
 ## Base URL
 
 ```
-https://moove-c241-pr543.et.r.appspot.com/
+Ask
 ```
 ## Endpoints
 This is a quick recap of Moove API endpoints, you can access the details on the related wiki pages.
