@@ -7,7 +7,7 @@ This is a wiki page of [Moove](https://github.com/C241-PR543-team)'s back-end RE
 	- [Endpoints](#endpoints)
 - [Authentication](https://github.com/C241-PR543-team/cloud-computing/wiki/Authentication)
 - [Plan](https://github.com/C241-PR543-team/cloud-computing/wiki/Plan)
-- [Location & Place](https://github.com/C241-PR543-team/cloud-computing/wiki/Location)
+- [Location & Place](https://github.com/C241-PR543-team/cloud-computing/wiki/Location-&-Place)
 - [User](https://github.com/C241-PR543-team/cloud-computing/wiki/User)
 # API Documentation
 The following is Moove API documentation. Below you'll find all the necessary information to integrate and use our API effectively.
