@@ -1,5 +1,36 @@
-This wiki page stores user-related APIs.
-### 1. Location Details
+This wiki page stores location (city) and place (destination) related APIs.
+### 1. All Locations
+Endpoint: `/locations`
+- HTTP Method: `GET`
+- Authentication: Required
+
+Example Responses:
+```json
+Status Code: 200
+{
+    "status": "success",
+    "message": "Getting place successful.",
+    "data": {
+        
+    }
+}
+```
+```json
+Status Code: 400
+{
+	"status": "fail",
+	"message": "Error getting place."
+}
+```
+```json
+Status code: 500
+{
+	"status": "error",
+	"message": "Internal server error."
+}
+```
+
+### 2. Location Details
 - Endpoint: `/locations/:location_id`
 - HTTP Method: `GET`
 - Authentication: Required
@@ -32,7 +63,38 @@ Status code: 500
 }
 ```
 
-### 2. Place Details
+### 3. All Places on a Location
+	- Endpoint: `/locations/:location_id/places`
+- HTTP Method: `GET`
+- Authentication: Required
+
+Example Responses:
+```json
+Status Code: 200
+{
+    "status": "success",
+    "message": "Getting place successful.",
+    "data": {
+       
+    }
+}
+```
+```json
+Status Code: 400
+{
+	"status": "fail",
+	"message": "Error getting place."
+}
+```
+```json
+Status code: 500
+{
+	"status": "error",
+	"message": "Internal server error."
+}
+```
+
+### 4. Place Details
 - Endpoint: `/places/:place_id`
 - HTTP Method: `GET`
 - Authentication: Required
