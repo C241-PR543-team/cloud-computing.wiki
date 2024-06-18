@@ -1,6 +1,6 @@
 This wiki page stores location (city) and place (destination) related APIs.
 ### 1. All Locations
-Endpoint: `/locations`
+- Endpoint: `/locations`
 - HTTP Method: `GET`
 - Authentication: Required
 
@@ -64,7 +64,7 @@ Status code: 500
 ```
 
 ### 3. All Places on a Location
-	- Endpoint: `/locations/:location_id/places`
+- Endpoint: `/locations/:location_id/places`
 - HTTP Method: `GET`
 - Authentication: Required
 
