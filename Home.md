@@ -21,22 +21,21 @@ This is a quick recap of Moove API endpoints, you can access the details on the 
 
 For every endpoint that require authorization, please provide the JWT token on header `authorization`. 
 
-| Endpoint                 | HTTP Method | Description              | Auth | Available |
-| ------------------------ | ----------- | ------------------------ | ---- | --------- |
-| /login                   | POST        | Log in an user           | NO   | YES       |
-| /register                | POST        | Register a new user      | NO   | YES       |
-| /logout                  | POST        | Log out an user          | YES  | YES       |
-| /plans/top               | GET         | Get top plans            | YES  | NO        |
-| /plans/:plan_id          | GET         | Get plan details         | YES  | NO        |
-| /plans/:plan_id/reviews  | GET         | Get plan reviews         | YES  | NO        |
-| /plans/                  | POST        | Create a new plan        | YES  | NO        |
-| /plans/:plan_id          | PUT         | Edit a plan              | YES  | NO        |
-| /plans/:plan_id<br>      | DELETE      | Delete a plan            | YES  | NO        |
-| /locations/:location_id  | GET         | Get a location/city      | YES  | YES       |
-| /places/:place_id        | GET         | Get a place/destination  | YES  | YES       |
-| /users/user_id           | GET         | Get user details         | YES  | YES       |
-| /users/user_id/history   | GET         | Get user trip history    | YES  | NO        |
-| /users/user_id/plan      | GET         | Get user saved plans     | YES  | NO        |
-| /users/user_id/interest  | GET         | Get user interests       | YES  | NO        |
-| /users/:user_id          | PUT         | Edit user info           | YES  | YES       |
-| /users/:user_id/password | PUT         | Reset user password      | YES  | YES       |
+| Endpoint                       | HTTP Method | Description                               | Auth | Available |
+| ------------------------------ | ----------- | ----------------------------------------- | ---- | --------- |
+| /login                         | POST        | Log in an user                            | NO   | YES       |
+| /register                      | POST        | Register a new user                       | NO   | YES       |
+| /logout                        | POST        | Log out an user                           | YES  | YES       |
+| /plans/:plan_id                | GET         | Get plan details                          | YES  | NO        |
+| /plans/                        | POST        | Create a new plan                         | YES  | NO        |
+| /plans/:plan_id                | PUT         | Edit a plan                               | YES  | NO        |
+| /locations                     | GET         | Get all locations/city                    | YES  | YES       |
+| /locations/:location_id        | GET         | Get a location/city                       | YES  | YES       |
+| /locations/:location_id/places | GET         | Get places/destination in a location/city | YES  | YES       |
+| /places/:place_id              | GET         | Get a place/destination                   | YES  | YES       |
+| /users/user_id                 | GET         | Get user details                          | YES  | YES       |
+| /users/user_id/history         | GET         | Get user trip history                     | YES  | NO        |
+| /users/user_id/plan            | GET         | Get user saved plans                      | YES  | NO        |
+| /users/user_id/interest        | GET         | Get user interests                        | YES  | NO        |
+| /users/:user_id                | PUT         | Edit user info                            | YES  | YES       |
+| /users/:user_id/password       | PUT         | Reset user password                       | YES  | YES       |
