@@ -33,7 +33,7 @@ For every endpoint that require authorization, please provide the JWT token on h
 | /plans/:plan_id          | PUT         | Edit a plan              | YES  | NO        |
 | /plans/:plan_id<br>      | DELETE      | Delete a plan            | YES  | NO        |
 | /locations/:location_id  | GET         | Get a location/city      | YES  | YES       |
-| /places/:place_id        | GET         | Get a place/destination  | YES  | NO        |
+| /places/:place_id        | GET         | Get a place/destination  | YES  | YES       |
 | /users/user_id           | GET         | Get user details         | YES  | YES       |
 | /users/user_id/history   | GET         | Get user trip history    | YES  | NO        |
 | /users/user_id/plan      | GET         | Get user saved plans     | YES  | NO        |
