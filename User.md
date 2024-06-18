@@ -141,10 +141,3 @@ Status code: 500
 	"message": "Internal server error."
 }
 ```
-### 7. Forget Password
-- Endpoint: `/users/password`
-- HTTP Method: `PUT`
-- Authentication: Not required
-```
-TBD
-```
