@@ -9,6 +9,7 @@ Example Responses:
 Status Code: 200
 {
     "status": "success",
+    "message": "Getting locations successful."
     "data": [
         {
             "location_id": 1,
@@ -90,7 +91,7 @@ Example Responses:
 Status Code: 200
 {
     "status": "success",
-    "message": "Getting place successful.",
+    "message": "Getting places within location successful.",
     "data": {
     "places": [
         {
@@ -119,7 +120,7 @@ Status Code: 200
 Status Code: 400
 {
 	"status": "fail",
-	"message": "Error getting place."
+	"message": "Error getting places within location."
 }
 ```
 ```json
