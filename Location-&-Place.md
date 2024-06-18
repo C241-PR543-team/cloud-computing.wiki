@@ -113,7 +113,7 @@ Status Code: 200
             "maps": "https://www.google.com/maps/@-6.125312399999999,106.8335377,15z"
         },
         "__comment": "and so on and so on"
-    }
+    ]
 }
 ```
 ```json
