@@ -34,8 +34,5 @@ For every endpoint that require authorization, please provide the JWT token on h
 | /locations/:location_id/places | GET         | Get places/destination in a location/city | YES  | YES       |
 | /places/:place_id              | GET         | Get a place/destination                   | YES  | YES       |
 | /users/user_id                 | GET         | Get user details                          | YES  | YES       |
-| /users/user_id/history         | GET         | Get user trip history                     | YES  | NO        |
-| /users/user_id/plan            | GET         | Get user saved plans                      | YES  | NO        |
-| /users/user_id/interest        | GET         | Get user interests                        | YES  | NO        |
 | /users/:user_id                | PUT         | Edit user info                            | YES  | YES       |
 | /users/:user_id/password       | PUT         | Reset user password                       | YES  | YES       |
