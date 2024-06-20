@@ -1,8 +1,6 @@
 This wiki page stores plan & recommendation APIs.
 
-This API was made by [machine learning](https://github.com/C241-PR543-team/machine-learning/tree/master/Model/Recommender) team using python and Flask API framework.
-
-> The URL used for this API is different, please ask the cloud computing team for more information.
+This API was made by [machine learning](https://github.com/C241-PR543-team/machine-learning/tree/master/Model/Recommender) team using python and Flask API framework. The URL used for this API is different, please ask the cloud computing team for more information.
 
 ### 1. Recommendation
 - Endpoint: `/recommendation`
