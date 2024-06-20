@@ -21,7 +21,7 @@ This is a quick recap of Moove API endpoints, you can access the details on the 
 
 For every endpoint that require authorization, please provide the JWT token on header `authorization`.
 
-You can get the token on login, each token lasts for 24 hours. 
+You can get the token on login, each token lasts 24 hours. 
 
 | Endpoint                       | HTTP Method | Description                               | Auth | Available |
 | ------------------------------ | ----------- | ----------------------------------------- | ---- | --------- |
