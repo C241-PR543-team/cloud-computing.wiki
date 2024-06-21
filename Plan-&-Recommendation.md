@@ -25,43 +25,15 @@ GET /plan?city=Jakarta&categories=alam:1,belanja:1,budaya:3,keluarga:4,relaksasi
 Example Response:
 ```json
 Status Code: 200
-[
-    {
-        "day": 1,
-        "places": [
-            {
-                "name": "Museum of Example",
-                "latitude": 40.7128,
-                "longitude": -74.0060
-            },
-            {
-                "name": "Example Park",
-                "latitude": 40.7306,
-                "longitude": -73.9352
-            }
-        ]
-    },
-    {
-        "day": 2,
-        "places": [
-            {
-                "name": "Another Example Place",
-                "latitude": 40.7580,
-                "longitude": -73.9855
-            }
-        ]
-    },
-    {
-        "day": 3,
-        "places": [
-            {
-                "name": "Yet Another Example Place",
-                "latitude": 40.7480,
-                "longitude": -73.9870
-            }
-        ]
-    }
-]
+{
+  "day_plans": [
+    "Day 1:\n - Monumen Nasional\n - Museum Tekstil\n",
+    "Day 2:\n - Taman Lapangan Banteng\n - Klenteng Jin De Yuan\n",
+    "Day 3:\n - Museum Sumpah Pemuda\n - Pantai Ancol\n",
+    "Day 4:\n - Tugu Proklamasi\n - Taman Ayodya\n",
+    "Day 5:\n - Museum Sasmita Loka Ahmad Yani\n - Taman Legenda Keong Emas\n"
+  ]
+}
 ```
 
 ### 2. Get Places Recommendation
@@ -87,77 +59,28 @@ GET /recommend?city=Jakarta&categories=alam:1,belanja:1,budaya:3,keluarga:4,rela
 
 Example Response:
 ```json
-Status Code: 200
-[
-    {
-        "Category": "Budaya, Keluarga",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.1753924, "lng": 106.8271528},
-        "Place_Name": "Monumen Nasional",
-        "Price": 20000.0
-    },
-    {
-        "Category": "Budaya",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.204630300000001, "lng": 106.8365324},
-        "Place_Name": "Museum Sasmita Loka Ahmad Yani",
-        "Price": 2000.0
-    },
-    {
-        "Category": "Hiburan, Keluarga",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.303904200000001, "lng": 106.8936219},
-        "Place_Name": "Taman Legenda Keong Emas",
-        "Price": 30000.0
-    },
-    {
-        "Category": "Budaya",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.2030468, "lng": 106.8466623},
-        "Place_Name": "Tugu Proklamasi",
-        "Price": 0.0
-    },
-    {
-        "Category": "Budaya",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.187963400000002, "lng": 106.8096081},
-        "Place_Name": "Museum Tekstil",
-        "Price": 5000.0
-    },
-    {
-        "Category": "Budaya",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.183838799999999, "lng": 106.8430507},
-        "Place_Name": "Museum Sumpah Pemuda",
-        "Price": 2000.0
-    },
-    {
-        "Category": "Hiburan, Keluarga",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.245229400000001, "lng": 106.7946655},
-        "Place_Name": "Taman Ayodya",
-        "Price": 0.0
-    },
-    {
-        "Category": "Hiburan, Relaksasi",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.170555, "lng": 106.8324629},
-        "Place_Name": "Taman Lapangan Banteng",
-        "Price": 0.0
-    },
-    {
-        "Category": "Hiburan, Alam, Keluarga",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.1194215, "lng": 106.8502435},
-        "Place_Name": "Pantai Ancol",
-        "Price": 25000.0
-    },
-    {
-        "Category": "Budaya",
-        "City": "Jakarta",
-        "Coordinate": {"lat": -6.144473700000001, "lng": 106.8126018},
-        "Place_Name": "Klenteng Jin De Yuan",
-        "Price": 0.0
-    }
+Status Code: 200[
+  {
+    "Category": "Budaya, Keluarga",
+    "City": "Jakarta",
+    "Coordinate": "{'lat': -6.1753924, 'lng': 106.8271528}",
+    "Place_Name": "Monumen Nasional",
+    "Price": 20000
+  },
+  {
+    "Category": "Budaya",
+    "City": "Jakarta",
+    "Coordinate": "{'lat': -6.204630300000001, 'lng': 106.8365324}",
+    "Place_Name": "Museum Sasmita Loka Ahmad Yani",
+    "Price": 2000
+  },
+  {
+    "Category": "Hiburan, Keluarga",
+    "City": "Jakarta",
+    "Coordinate": "{'lat': -6.303904200000001, 'lng': 106.8936219}",
+    "Place_Name": "Taman Legenda Keong Emas",
+    "Price": 30000
+  },
+  "___comment": "and so on and so on"
 ]
 ```
