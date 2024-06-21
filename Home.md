@@ -6,7 +6,7 @@ This is a wiki page of [Moove](https://github.com/C241-PR543-team)'s back-end RE
 	- [Base URL](#base-url)
 	- [Endpoints](#endpoints)
 - [Authentication](https://github.com/C241-PR543-team/cloud-computing/wiki/Authentication)
-- [Plan](https://github.com/C241-PR543-team/cloud-computing/wiki/Plan)
+- [Plan](https://github.com/C241-PR543-team/cloud-computing/wiki/Plan-&-Recommendation)
 - [Location & Place](https://github.com/C241-PR543-team/cloud-computing/wiki/Location-&-Place)
 - [User](https://github.com/C241-PR543-team/cloud-computing/wiki/User)
 # API Documentation
